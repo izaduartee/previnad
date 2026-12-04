@@ -1,6 +1,8 @@
 # PrevInad
 
-Sistema preditivo de alerta precoce de inadimplência com aprendizado de máquina. Projeto prático da disciplina SIN 323 (Inteligência Artificial), Universidade Federal de Viçosa, Campus Rio Paranaíba, 2026/2. Docente: Profa. Dra. Larissa Ferreira Rodrigues Moreira.
+Sistema preditivo de alerta precoce de inadimplência com aprendizado de máquina. 
+Projeto prático da disciplina SIN 323 - Inteligência Artificial, Universidade Federal de Viçosa, Campus Rio Paranaíba, 2026/2. 
+Profa. Dra. Larissa Ferreira Rodrigues Moreira.
 
 Autores: Izabela Pereira Duarte, Manuelle Julia Gomes Santana e Rafael Ferreira Ribeiro.
 
